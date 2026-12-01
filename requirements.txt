@@ -1,0 +1,9 @@
+numpy
+pandas
+scipy
+scikit-image
+nibabel
+SimpleITK
+pydicom
+tqdm
+iterative-stratification
